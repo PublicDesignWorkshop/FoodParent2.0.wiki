@@ -7,4 +7,5 @@ FoodParent is a web-based application as a part of Concrete Jungle’s FoodParen
 FoodParent Github package contains **package.json** file to download dependency libraries automatically via 
 
     sudo npm install (for Mac / Linux) 
+
     npm install (for Windows)
