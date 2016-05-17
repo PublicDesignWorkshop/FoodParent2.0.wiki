@@ -1,1 +1,1 @@
- 
+ ![FoodParent] (https://github.com/PublicDesignWorkshop/FoodParent2.0/blob/master/static/images/splash.png)
